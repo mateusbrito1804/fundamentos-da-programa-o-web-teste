@@ -1,0 +1,112 @@
+/* 
+* limpando formatações * 
+
+*/
+ *{
+    margin: 0;
+    padding: 0;
+ }
+
+/*
+
+ajustes do boddy 
+
+*/
+body{
+    background-color: rgb(117, 117, 117);
+    
+}
+/* 
+
+titulo/HEADER
+
+*/
+
+#header{
+    background-color: rgb(117, 117,117);
+    padding: 10px;
+    text-align: center;
+}
+
+/*
+
+ajustes do menu
+
+*/
+
+#menu{
+    padding: 30px
+ }
+#logo,menu,h3{
+    padding: 40px;
+}
+
+/* 
+
+menu links 
+
+*/
+#header a:link, #header a:visited{
+    color: beige;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+#header a:hover{
+    color: rgb(14, 15, 15);
+    background-color: aliceblue;
+  
+}
+
+#content{
+    width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+
+}
+/* 
+ajustes das imagens da lista
+*/
+.img-post{
+    width: 250px;
+    border-radius: 20px;
+    
+}
+/* fontes ul/h3 */
+ul{
+    color: rgb(8, 10, 10);
+    font-size: x-large;
+}
+
+
+/* 
+TITULOS
+*/
+#titulo{
+    color: rgb(46, 33, 33);
+    padding: 30px;
+    font-size: xx-large;
+
+}
+
+/* 
+portifolio
+*/
+
+button{
+    padding: 10px 40px;
+    border-radius: 20px;
+    background-color: rgba(14, 209, 134, 0.486);
+    font-size: 18px;
+}
+
+
+
+ 
+    
+
+
+
+
+
+
